@@ -1,0 +1,6 @@
+{
+  "name": "LocalX",
+  "description": "An offline-first X-style social feed app where AI personas dynamically generate posts, replies, threads, and DMs, backed by local Room storage and warm-up template posts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
